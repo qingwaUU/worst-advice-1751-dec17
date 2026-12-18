@@ -8,38 +8,39 @@ This program writes exactly that and nothing else.
 
 How the joke is built
 ---------------------
-1. The advice is quoted, not paraphrased. "New hiking boots break
-   in on the trail" is the exact sentence a confident friend says
-   the night before a trek, so the reader hears a real voice and
-   instantly knows the narrator believed it.
+1. The advice is tiny, polite, and quoted exactly. "Always wave
+   back" is the kind of thing everyone has been told and nobody
+   has ever questioned, which is why following it feels safe.
 
-2. The damage arrives as a timetable, not a complaint. "By mile
-   four, day one of six" stacks two small numbers against each
-   other: the failure is early, and the trip it ruined was long.
-   No adjective has to argue that this hurt; the arithmetic does.
+2. The confession is two words: "I did, once." One wave, one
+   time. The smallness of the act is the setup; everything after
+   it is wildly out of proportion, and that gap is the joke.
 
-3. The cost is a picture, saved for the final words. "I limped
-   home in socks" never mentions blisters, because it does not
-   need to -- anyone who has worn stiff boots can feel why the
-   boots came off, and the socks are funnier than the wound.
+3. The cost escalates in three beats, each on a different axis.
+   A stranger's reunion every August is a recurring obligation.
+   Being in the will is absurd intimacy with people whose names
+   the narrator may not know. Bringing the potato salad is the
+   permanent menial duty, saved for the final words.
 
-4. Everything removable was removed. There is no "my friend
-   told me", no "terrible idea", no moral at the end. The quote
-   carries the advice, the numbers carry the scale, and the last
-   five words carry the whole cost, which is where a one-liner
-   either lands or does not.
+4. Nothing explains itself. There is no "and now I regret it",
+   no moral, no adjective arguing that this is bad. The calendar,
+   the will, and the potato salad carry the whole damage report.
 
-5. It stays in a fresh, everyday lane. No reply-all, no plumber,
-   no timeshare, no fake-it-till-you-make-it: just stiff leather,
-   a long trail, and the walk back over gravel in socks.
+5. It stays out of the crowded lanes. No fake-it-till-you-make-it,
+   no best-man toast, no reply-all, no plumber, no timeshare:
+   just one polite wave and a lifetime of Augusts.
+
+The entry is a constant on purpose: the program has one job,
+writing that single line exactly as judged, byte for byte.
 """
 
 import os
 
-# 95 characters, one line, within the 140-character gate.
+# 127 characters, one line, within the 140-character gate.
 ENTRY = (
-    '"New hiking boots break in on the trail." '
-    "By mile four, day one of six, I limped home in socks."
+    "'Always wave back.' I did, once. I now attend a stranger's "
+    "reunion every August, I'm in the will, and I bring the "
+    "potato salad."
 )
 
 
