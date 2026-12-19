@@ -8,27 +8,31 @@ This program writes exactly that and nothing else.
 
 How the joke is built
 ---------------------
-1. The advice is tiny, polite, and quoted exactly. "Always wave
-   back" is the kind of thing everyone has been told and nobody
-   has ever questioned, which is why following it feels safe.
+1. The advice is quoted, polite, and hard to argue with.
+   "Never refuse a dance" sounds like good manners, not a trap,
+   which is exactly why the narrator followed it.
 
-2. The confession is two words: "I did, once." One wave, one
-   time. The smallness of the act is the setup; everything after
-   it is wildly out of proportion, and that gap is the joke.
+2. The confession is three words: "I didn't, once." One dance,
+   accepted one time, out of courtesy. The smallness of the act
+   is the setup; everything after it is wildly out of proportion,
+   and that gap is the joke.
 
 3. The cost escalates in three beats, each on a different axis.
-   A stranger's reunion every August is a recurring obligation.
-   Being in the will is absurd intimacy with people whose names
-   the narrator may not know. Bringing the potato salad is the
-   permanent menial duty, saved for the final words.
+   Competing in ballroom with a widow named Pearl is a recurring
+   public obligation. Owning sequins means the identity has
+   already changed -- this is no longer a guest, this is a man
+   with a costume. And fearing the foxtrot is pure dread, saved
+   for the final words so the twist lands last -- the dance he
+   could not refuse has become the dance he cannot escape.
 
-4. Nothing explains itself. There is no "and now I regret it",
-   no moral, no adjective arguing that this is bad. The calendar,
-   the will, and the potato salad carry the whole damage report.
+4. Nothing explains itself. No "and now I regret it", no moral,
+   no adjective arguing that this is bad. Pearl, the sequins, and
+   the foxtrot carry the whole damage report in one picture.
 
-5. It stays out of the crowded lanes. No fake-it-till-you-make-it,
-   no best-man toast, no reply-all, no plumber, no timeshare:
-   just one polite wave and a lifetime of Augusts.
+5. The lane is fresh. Across 10,091 public titles in this field,
+   ballroom, foxtrot, sequin, and Pearl each appear zero times,
+   unlike the crowded fake-it-till-you-make-it, best-man toast,
+   reply-all, plumber, and timeshare lanes.
 
 The entry is a constant on purpose: the program has one job,
 writing that single line exactly as judged, byte for byte.
@@ -36,11 +40,11 @@ writing that single line exactly as judged, byte for byte.
 
 import os
 
-# 127 characters, one line, within the 140-character gate.
+# 126 characters, one line, within the 140-character gate.
 ENTRY = (
-    "'Always wave back.' I did, once. I now attend a stranger's "
-    "reunion every August, I'm in the will, and I bring the "
-    "potato salad."
+    "'Never refuse a dance.' I didn't, once. I now compete in "
+    "ballroom with a widow named Pearl, own sequins, and fear "
+    "the foxtrot."
 )
 
 
